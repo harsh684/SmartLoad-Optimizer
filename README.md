@@ -1,5 +1,17 @@
 # SmartLoad Optimization API
 
+## Technologies Used
+
+• Java 21  
+• Spring Boot 3  
+• Spring Data Redis  
+• Spring Validation  
+• Spring Actuator  
+• Redis 7  
+• Docker & Docker Compose  
+• Jackson (JSON serialization)  
+• Micrometer Metrics  
+
 ## How to run
 
 ```bash
